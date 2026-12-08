@@ -22,6 +22,7 @@ public class MainActivity extends AppCompatActivity {
     private TextView tvRezultat;
     private final ArrayList<Banca> listaBanci = new ArrayList<>();
 
+
     private final ActivityResultLauncher<Intent> launcherLista =
             registerForActivityResult(new ActivityResultContracts.StartActivityForResult(), result -> {
                 if (result.getResultCode() == RESULT_OK && result.getData() != null) {

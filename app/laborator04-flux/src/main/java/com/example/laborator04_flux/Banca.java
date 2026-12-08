@@ -1,13 +1,17 @@
 package com.example.laborator04_flux;
 
-
 import android.os.Parcel;
 import android.os.Parcelable;
 
-import java.io.Serializable;
-import java.util.List;
+import androidx.room.Entity;
+import androidx.room.Ignore;
+import androidx.room.PrimaryKey;
 
+@Entity(tableName = "banci")
 public class Banca implements Parcelable {
+
+    @PrimaryKey(autoGenerate = true)
+    private int id;
 
     private String culoare;
     private int locuri;
@@ -16,16 +20,18 @@ public class Banca implements Parcelable {
     private int nrPicioare;
     private boolean esteConfortabila;
 
-    public Banca(String culoare, int locuri, boolean esteOcupata, String zona, int nrPicioare, boolean esteConfortabila){
-        this.culoare=culoare;
-        this.locuri=locuri;
-        this.esteOcupata=esteOcupata;
-        this.zona=zona;
-        this.nrPicioare=nrPicioare;
-        this.esteConfortabila=esteConfortabila;
+    public Banca(String culoare, int locuri, boolean esteOcupata, String zona, int nrPicioare, boolean esteConfortabila) {
+        this.culoare = culoare;
+        this.locuri = locuri;
+        this.esteOcupata = esteOcupata;
+        this.zona = zona;
+        this.nrPicioare = nrPicioare;
+        this.esteConfortabila = esteConfortabila;
     }
 
+    @Ignore
     protected Banca(Parcel in) {
+        id = in.readInt();
         culoare = in.readString();
         locuri = in.readInt();
         esteOcupata = in.readByte() != 0;
@@ -36,6 +42,7 @@ public class Banca implements Parcelable {
 
     @Override
     public void writeToParcel(Parcel dest, int flags) {
+        dest.writeInt(id);
         dest.writeString(culoare);
         dest.writeInt(locuri);
         dest.writeByte((byte) (esteOcupata ? 1 : 0));
@@ -61,20 +68,20 @@ public class Banca implements Parcelable {
         }
     };
 
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
     public String getCuloare() { return culoare; }
     public int getLocuri() { return locuri; }
     public boolean isEsteOcupata() { return esteOcupata; }
     public String getZona() { return zona; }
     public int getNrPicioare() { return nrPicioare; }
-
-    public boolean isEsteConfortabila() {
-        return esteConfortabila;
-    }
+    public boolean isEsteConfortabila() { return esteConfortabila; }
 
     @Override
     public String toString() {
         return "Banca{" +
-                "culoare='" + culoare + '\'' +
+                "id=" + id +
+                ", culoare='" + culoare + '\'' +
                 ", locuri=" + locuri +
                 ", esteOcupata=" + esteOcupata +
                 ", zona='" + zona + '\'' +
@@ -83,4 +90,3 @@ public class Banca implements Parcelable {
                 '}';
     }
 }
-
