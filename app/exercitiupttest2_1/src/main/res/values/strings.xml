@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">exercitiupttest2_1</string>
+    <string name="vezi_galerie">vezi galerie</string>
+    <string name="specie">specie</string>
+    <string name="nume">nume</string>
+    <string name="btncauta">btnCauta</string>
+    <string name="oras">oras</string>
+    <string name="vreme">vreme</string>
+    <string-array name="perioade">
+        <item> 1 zi</item>
+        <item>5 zile</item>
+    </string-array>
+</resources>
