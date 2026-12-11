@@ -1,3 +1,30 @@
 <resources>
     <string name="app_name">exercitiu2_2</string>
+    <string name="nume">nume</string>
+    <string name="e_departe">e departe</string>
+    <string name="continent">continent</string>
+    <string name="adauga_destinatie">adauga destinatie</string>
+    <string name="salveaza">salveaza</string>
+    <string name="link_pagina">link pagina</string>
+    <string name="link_poza">link poza</string>
+    <string-array name="nrVizitator">
+        <item>1</item>
+        <item>3</item>
+        <item>5</item>
+    </string-array>
+
+    <string-array name="filtru">
+        <item>aproape</item>
+        <item>departe</item>
+    </string-array>
+    <string name="numar_destinatii">Numar destinatii: %d</string>
+    <string name="filtreaza">filtreaza</string>
+    <string name="toate">toate</string>
+    <string name="sterge">sterge</string>
+    <string name="afiseaza">afiseaza</string>
+    <string name="vreme">vreme</string>
+    <string name="alege_destinatie">alege o destinatie</string>
+    <string name="eroare_vreme">nu am putut obtine vremea</string>
+    <string name="vreme_rezultat">%1$s: min %2$.1f, max %3$.1f</string>
+    <string name="destinatie_adaugata">destinatie adaugata</string>
 </resources>

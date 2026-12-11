@@ -1,10 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".AdaugaActivitate">
+    tools:context=".AdaugaDestinatie"
+    android:orientation="vertical">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <Spinner
+        android:id="@+id/spVizitatori"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:entries="@array/nrVizitator"/>
+
+    <CheckBox
+        android:id="@+id/cbDeparte"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/e_departe"/>
+
+    <EditText
+        android:id="@+id/etNume"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/nume"/>
+
+    <EditText
+        android:id="@+id/etLink"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/link_pagina"/>
+
+    <EditText
+        android:id="@+id/etURLpoza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/link_poza"/>
+
+    <Button
+        android:id="@+id/btnSalveaza"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/salveaza"/>
+</LinearLayout>
