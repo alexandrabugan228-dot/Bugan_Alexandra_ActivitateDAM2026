@@ -1,0 +1,29 @@
+{
+  "colectie": "Seara de film",
+  "filme": [
+    {
+      "titlu": "Dosar Secret",
+      "an": 2019,
+      "rating": 8.1,
+      "vazut": true,
+      "link": "https://ro.wikipedia.org/wiki/Film",
+      "regizor": { "nume": "Ana Popescu", "tara": "Romania" }
+    },
+    {
+      "titlu": "Ultima Gara",
+      "an": 2021,
+      "rating": 7.4,
+      "vazut": false,
+      "link": "https://ro.wikipedia.org/wiki/Cinema",
+      "regizor": { "nume": "Mihai Ionescu", "tara": "Romania" }
+    },
+    {
+      "titlu": "Orasul de Sticla",
+      "an": 2023,
+      "rating": 9.0,
+      "vazut": false,
+      "link": "https://ro.wikipedia.org/wiki/Regizor",
+      "regizor": { "nume": "Elena Dumitrescu", "tara": "Franta" }
+    }
+  ]
+}

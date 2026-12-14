@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AfisareFilm"
+    android:orientation="vertical">
+
+
+    <CheckBox
+        android:id="@+id/cvfiltru"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/doar_vazute"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnFiltru"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/filtreaza"/>
+        <Button
+            android:id="@+id/btnToate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/toate"/>
+
+        <Button
+            android:id="@+id/btnStergeTot"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sterge tot"/>
+
+    </LinearLayout>
+    <Button
+        android:id="@+id/btnImporta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btnImporta"/>
+    <TextView
+        android:id="@+id/tvNumar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/tv"/>
+    <ListView
+        android:id="@+id/lvFilme"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+</LinearLayout>

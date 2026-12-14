@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AdaugaFilm"
+    android:orientation="vertical">
+
+    <EditText
+        android:id="@+id/etTitlu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/titlu"/>
+    <EditText
+        android:id="@+id/etRegizor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/regizor"/>
+    <EditText
+        android:id="@+id/etLink"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/link"/>
+    <RatingBar
+        android:id="@+id/rbRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:numStars="5"
+        android:stepSize="0.5"/>
+    <Spinner
+        android:id="@+id/spAn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:entries="@array/an"/>
+
+    <CheckBox
+        android:id="@+id/cbVazut"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/e_vazut"/>
+    <Button
+        android:id="@+id/btnSalvare"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/salveaza"/>
+
+</LinearLayout>

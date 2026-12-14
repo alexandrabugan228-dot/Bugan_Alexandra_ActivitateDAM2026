@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">exercitiu2_4</string>
+    <string name="adauga">Adauga</string>
+    <string name="afisare_carti">Afisare filme</string>
+    <string name="titlu">titlu</string>
+    <string name="regizor">regizor</string>
+    <string name="link">link</string>
+    <string name="rating">rating</string>
+    <string name="e_vazut">e vazut?</string>
+    <string name="salveaza">Salveaza</string>
+    <string name="doar_vazute">doar vazute</string>
+    <string name="filtreaza">Filtreaza</string>
+    <string name="toate">toate</string>
+    <string name="tv">numar filme: %d</string>
+    <string name="sterge_tot">Sterge tot</string>
+    <string-array name="an">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <string name="importa">Importa</string>
+    <string name="import_reusit">Filme importate</string>
+    <string name="btnImporta">Importa</string>
+</resources>
