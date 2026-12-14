@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">exercitiu2_5</string>
+    <string-array name="categorii">
+        <item>Toate</item>
+        <item>Ciorbe</item>
+        <item>Feluri principale</item>
+        <item>Desert</item>
+    </string-array>
+    <string name="info_format">Preparate: %1$d, pret mediu: %2$.2f lei</string>
+    <string name="salveaza">Salveaza</string>
+    <string name="salvat_format">Salvat. In baza de date: %1$d preparate</string>
+    <string name="btn">skldjfsjdf</string>
+</resources>

@@ -1,0 +1,42 @@
+[
+  {
+    "nume": "Ciorba de perisoare",
+    "categorie": "Ciorbe",
+    "pret": 19.5,
+    "vegetarian": false,
+    "link": "https://ro.wikipedia.org/wiki/Ciorbă",
+    "nutritie": { "calorii": 320, "portie": "400 ml" }
+  },
+  {
+    "nume": "Ciorba de legume",
+    "categorie": "Ciorbe",
+    "pret": 15.0,
+    "vegetarian": true,
+    "link": "https://ro.wikipedia.org/wiki/Supă",
+    "nutritie": { "calorii": 180, "portie": "400 ml" }
+  },
+  {
+    "nume": "Sarmale cu mamaliga",
+    "categorie": "Feluri principale",
+    "pret": 34.0,
+    "vegetarian": false,
+    "link": "https://ro.wikipedia.org/wiki/Sarmale",
+    "nutritie": { "calorii": 650, "portie": "350 g" }
+  },
+  {
+    "nume": "Tocanita de ciuperci",
+    "categorie": "Feluri principale",
+    "pret": 28.0,
+    "vegetarian": true,
+    "link": "https://ro.wikipedia.org/wiki/Tocană",
+    "nutritie": { "calorii": 420, "portie": "300 g" }
+  },
+  {
+    "nume": "Papanasi",
+    "categorie": "Desert",
+    "pret": 24.0,
+    "vegetarian": true,
+    "link": "https://ro.wikipedia.org/wiki/Papanași",
+    "nutritie": { "calorii": 580, "portie": "2 bucati" }
+  }
+]
